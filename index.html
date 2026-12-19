@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harsh Kumar — AI &amp; Full-Stack Engineer</title>
+  <meta name="description" content="Portfolio of Harsh Kumar — B.Tech IT student at Guru Ghasidas Vishwavidyalaya building AI systems from first principles and shipping them as products people use.">
+  <meta name="author" content="Harsh Kumar">
+  <meta name="theme-color" content="#F3EFE5">
+  <meta name="color-scheme" content="light">
+
+  <!-- Canonical + Open Graph / social. Absolute URLs point at the live custom domain. -->
+  <link rel="canonical" href="https://harsh-portfolio.xyz/">
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Harsh Kumar">
+  <meta property="og:url" content="https://harsh-portfolio.xyz/">
+  <meta property="og:title" content="Harsh Kumar — AI &amp; Full-Stack Engineer">
+  <meta property="og:description" content="I build AI systems from first principles — and ship them as products people actually use.">
+  <meta property="og:image" content="https://harsh-portfolio.xyz/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Harsh Kumar — AI &amp; Full-Stack Engineer, with portrait and toolkit strip">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Harsh Kumar — AI &amp; Full-Stack Engineer">
+  <meta name="twitter:description" content="I build AI systems from first principles — and ship them as products people actually use.">
+  <meta name="twitter:image" content="https://harsh-portfolio.xyz/assets/img/og-image.jpg">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BricolageGrotesque-Latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/portrait.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Harsh Kumar",
+    "jobTitle": "AI & Full-Stack Developer",
+    "email": "mailto:kumarjhaharsh5@gmail.com",
+    "telephone": "+91-9798490734",
+    "url": "https://harsh-portfolio.xyz/",
+    "image": "https://harsh-portfolio.xyz/assets/img/og-image.jpg",
+    "sameAs": [
+      "https://github.com/Harsh-jha23",
+      "https://www.linkedin.com/in/harsh-kumar-91071529a/"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Guru Ghasidas Vishwavidyalaya (Central University)"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bilaspur",
+      "addressRegion": "Chhattisgarh",
+      "addressCountry": "IN"
+    },
+    "knowsAbout": [
+      "Large Language Models",
+      "PyTorch",
+      "TensorFlow",
+      "Transformers",
+      "Diffusion Models",
+      "Flutter",
+      "Node.js",
+      "FastAPI",
+      "Firebase"
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Reusable icon symbols -->
+  <svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-up-right" viewBox="0 0 16 16">
+        <path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-right" viewBox="0 0 16 16">
+        <path d="M2.5 8h11M9.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-down" viewBox="0 0 16 16">
+        <path d="M8 2.5v11M4 9.5l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-up" viewBox="0 0 16 16">
+        <path d="M8 13.5v-11M4 6.5l4-4 4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 16 16">
+        <path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M2.5 13.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 16 16">
+        <rect x="5.5" y="5.5" width="8" height="8" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10.5 5.5V3.6a1.1 1.1 0 0 0-1.1-1.1H3.6a1.1 1.1 0 0 0-1.1 1.1v5.8a1.1 1.1 0 0 0 1.1 1.1h1.9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 16 16">
+        <path d="M2.8 8.4 6.2 11.6 13.2 4.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 16 16">
+        <rect x="3.5" y="7" width="9" height="6.5" rx="1.6" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24">
+        <path d="M19.5 4.5C12 4.5 6 8.2 6 14.2c0 2.2 1.4 4 3.7 4 5.9 0 9.8-6.1 9.8-13.7Z" fill="currentColor"/>
+        <path d="M4.5 20c2.2-4.7 5.8-8 10.7-10.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Harsh Kumar — back to top">
+        <span class="brand__mark" aria-hidden="true">HK</span>
+        <span class="brand__name">Harsh Kumar</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work"><span>01</span>Work</a>
+        <a href="#about"><span>02</span>About</a>
+        <a href="#experience"><span>03</span>Experience</a>
+        <a href="#contact"><span>04</span>Contact</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-resume" href="assets/docs/Harsh_Kumar_Resume.pdf" target="_blank" rel="noopener">
+          Résumé <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <nav class="mobile-nav__links" aria-label="Mobile navigation">
+      <a href="#work"><span class="mobile-nav__num">01</span><span>Work</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      <a href="#about"><span class="mobile-nav__num">02</span><span>About</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      <a href="#experience"><span class="mobile-nav__num">03</span><span>Experience</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      <a href="#contact"><span class="mobile-nav__num">04</span><span>Contact</span><svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <a class="mobile-nav__mail" href="mailto:kumarjhaharsh5@gmail.com">kumarjhaharsh5@gmail.com</a>
+      <div class="mobile-nav__socials">
+        <a href="https://www.linkedin.com/in/harsh-kumar-91071529a/" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a href="https://github.com/Harsh-jha23" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+        <a href="assets/docs/Harsh_Kumar_Resume.pdf" target="_blank" rel="noopener">Résumé <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__meta">
+          <span class="hero__meta-item"><span class="dot dot--accent" aria-hidden="true"></span> Portfolio — Vol. 01 / 2026–27</span>
+          <span class="hero__meta-item">Bilaspur, IN <span class="meta-sep" aria-hidden="true">·</span> <span data-ist>--:--</span> IST</span>
+        </div>
+
+        <div class="hero__grid">
+          <div class="hero__main">
+            <p class="hero__kicker"><span>AI / ML</span><i aria-hidden="true">×</i><span>Full-stack</span><i aria-hidden="true">×</i><span>Product</span></p>
+            <h1 class="hero__name" id="hero-title" aria-label="Harsh Kumar">
+              <span class="line"><span class="line__in">HARSH</span></span>
+              <span class="line line--two"><span class="line__in line__in--outline">KUMAR</span><span class="hero__dot" aria-hidden="true"></span></span>
+            </h1>
+          </div>
+
+          <figure class="hero__visual">
+            <div class="portrait">
+              <img src="assets/img/portrait.webp" width="1100" height="1375" alt="Harsh Kumar in a dark suit" fetchpriority="high" decoding="async">
+              <div class="portrait__plate">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Currently — building research tools at <b>GGV</b></span>
+              </div>
+            </div>
+            <svg class="badge-ring" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+              <defs>
+                <path id="badge-circle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"/>
+              </defs>
+              <circle cx="60" cy="60" r="57" class="badge-ring__disc"/>
+              <circle cx="60" cy="60" r="49.5" class="badge-ring__line"/>
+              <text class="badge-ring__text"><textPath href="#badge-circle" startOffset="0">B.TECH IT ’27 · GGV · BILASPUR · AI × PRODUCT · </textPath></text>
+              <path class="badge-ring__mark" d="M60 47v26M47 60h26M50.8 50.8l18.4 18.4M69.2 50.8 50.8 69.2"/>
+            </svg>
+          </figure>
+
+          <div class="hero__pitch">
+            <p class="hero__tagline">I build AI systems from first principles — and ship them as products people <em>actually use.</em></p>
+            <p class="hero__copy">I'm Harsh, an Information Technology undergrad at Guru Ghasidas Vishwavidyalaya, Bilaspur. I've co-built a ~100M-parameter Hinglish language model, shipped a Flutter app past 100+ installs on Google Play, and currently build research tools for faculty.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#work"><span>Explore selected work</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
+              <a class="btn btn--ghost" href="assets/docs/Harsh_Kumar_Resume.pdf" download="Harsh_Kumar_Resume.pdf"><span>Download résumé</span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <dl class="hero__stats">
+          <div class="stat">
+            <dt>Parameters in Chad</dt>
+            <dd>≈100M</dd>
+          </div>
+          <div class="stat">
+            <dt>Installs on Google Play</dt>
+            <dd>100+</dd>
+          </div>
+          <div class="stat">
+            <dt>Projects shipped end-to-end</dt>
+            <dd>05</dd>
+          </div>
+          <div class="stat">
+            <dt>CGPA, B.Tech IT</dt>
+            <dd>7.94<span>/10</span></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <div class="ticker__group">
+            <span>PyTorch</span><i>✦</i><span>Transformers</span><i>✦</i><span>Flutter</span><i>✦</i><span>FastAPI</span><i>✦</i><span>Node.js</span><i>✦</i><span>Diffusion Models</span><i>✦</i><span>Firebase</span><i>✦</i><span>ONNX</span><i>✦</i>
+          </div>
+          <div class="ticker__group">
+            <span>PyTorch</span><i>✦</i><span>Transformers</span><i>✦</i><span>Flutter</span><i>✦</i><span>FastAPI</span><i>✦</i><span>Node.js</span><i>✦</i><span>Diffusion Models</span><i>✦</i><span>Firebase</span><i>✦</i><span>ONNX</span><i>✦</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= WORK ============================= -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__top">
+            <span class="eyebrow"><i>01</i> Selected work</span>
+            <span class="section-head__note">Five builds · 2025 — 2026</span>
+          </div>
+          <h2 class="section-title reveal" id="work-title">Things I've <em>shipped.</em></h2>
+          <div class="section-head__bottom reveal" style="--delay:.08s">
+            <p>From a language model trained on free TPUs to a college app on Google Play — a few projects I'm proud of, explained the way I'd tell a friend.</p>
+            <span class="section-head__hint" aria-hidden="true">Pick a project <svg class="icon"><use href="#i-down"/></svg></span>
+          </div>
+        </header>
+
+        <div class="work__layout">
+          <div class="work__index" role="tablist" aria-label="Selected projects" aria-orientation="vertical">
+            <button class="work-tab is-active" id="tab-chad" type="button" role="tab" aria-selected="true" aria-controls="panel-chad" tabindex="0">
+              <span class="work-tab__num">01</span>
+              <span class="work-tab__body"><span class="work-tab__name">Chad</span><span class="work-tab__cat">Generative AI · LLM</span></span>
+              <svg class="icon work-tab__arrow" aria-hidden="true"><use href="#i-right"/></svg>
+            </button>
+            <button class="work-tab" id="tab-idm" type="button" role="tab" aria-selected="false" aria-controls="panel-idm" tabindex="-1">
+              <span class="work-tab__num">02</span>
+              <span class="work-tab__body"><span class="work-tab__name">IDM-VTON</span><span class="work-tab__cat">Diffusion · Computer vision</span></span>
+              <svg class="icon work-tab__arrow" aria-hidden="true"><use href="#i-right"/></svg>
+            </button>
+            <button class="work-tab" id="tab-churn" type="button" role="tab" aria-selected="false" aria-controls="panel-churn" tabindex="-1">
+              <span class="work-tab__num">03</span>
+              <span class="work-tab__body"><span class="work-tab__name">Churn Prediction</span><span class="work-tab__cat">Machine learning · ANN</span></span>
+              <svg class="icon work-tab__arrow" aria-hidden="true"><use href="#i-right"/></svg>
+            </button>
+            <button class="work-tab" id="tab-present" type="button" role="tab" aria-selected="false" aria-controls="panel-present" tabindex="-1">
+              <span class="work-tab__num">04</span>
+              <span class="work-tab__body"><span class="work-tab__name">Present-Me</span><span class="work-tab__cat">Flutter · EdTech</span></span>
+              <svg class="icon work-tab__arrow" aria-hidden="true"><use href="#i-right"/></svg>
+            </button>
+            <button class="work-tab" id="tab-agri" type="button" role="tab" aria-selected="false" aria-controls="panel-agri" tabindex="-1">
+              <span class="work-tab__num">05</span>
+              <span class="work-tab__body"><span class="work-tab__name">AgriDirect</span><span class="work-tab__cat">Flutter · Marketplace</span></span>
+              <svg class="icon work-tab__arrow" aria-hidden="true"><use href="#i-right"/></svg>
+            </button>
+            <a class="work__index-link" href="https://github.com/Harsh-jha23" target="_blank" rel="noopener">More experiments on GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+          </div>
+
+          <div class="work__stage">
+
+            <!-- 01 Chad -->
+            <article class="project is-active" id="panel-chad" role="tabpanel" aria-labelledby="tab-chad" tabindex="0">
+              <div class="project__art art--chad">
+                <span class="art__watermark" aria-hidden="true">CHAD</span>
+                <div class="art__label art__label--light">Live demo <span>chad-project-mu.vercel.app</span></div>
+                <div class="browser" aria-hidden="true">
+                  <div class="browser__bar">
+                    <span class="browser__dots"><i></i><i></i><i></i></span>
+                    <span class="browser__url"><svg class="icon"><use href="#i-lock"/></svg> chad-project-mu.vercel.app</span>
+                    <span class="browser__plus">+</span>
+                  </div>
+                  <div class="browser__screen">
+                    <img src="assets/img/projects/chad.webp" width="1440" height="1000" alt="Chad web app with the model-loading prompt and chat input" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="float-card float-card--orange" aria-hidden="true">
+                  <strong>≈100M</strong>
+                  <span>parameters, from scratch</span>
+                </div>
+                <div class="float-card float-card--paper" aria-hidden="true">
+                  <span class="status-dot"></span>
+                  <span><b>Runs in your browser</b>no server · no API</span>
+                </div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__meta">
+                  <span>01 / 05</span><span>Generative AI · Team project</span><span>2026</span>
+                </div>
+                <h3 class="project__title"><span class="project__name">Chad</span> <em>a Hinglish LLM, built from scratch.</em></h3>
+                <div class="project__grid">
+                  <p class="project__lead">A ~100M-parameter Llama-style language model that chats in Romanized Hinglish. We built every layer ourselves — tokenizer, pretraining, alignment and interface — to understand how a modern LLM really works.</p>
+                  <ul class="project__points">
+                    <li>Co-built the decoder by hand: RoPE, grouped-query attention, SwiGLU, RMSNorm, 12 layers and a 1K context window.</li>
+                    <li>Trained a 32K byte-level BPE tokenizer and pretrained on a 4.13B-token Hinglish corpus on free Kaggle TPUs.</li>
+                    <li>Aligned it with SFT on teacher-distilled chats, then DPO; exported to int8 ONNX so the chat demo runs fully in the browser (≈78 tok/s on WASM).</li>
+                  </ul>
+                </div>
+                <div class="project__foot">
+                  <ul class="tags" aria-label="Tech stack">
+                    <li>PyTorch</li><li>Transformers</li><li>BPE</li><li>SFT + DPO</li><li>ONNX</li><li>Vite</li><li>FastAPI</li>
+                  </ul>
+                  <div class="project__links">
+                    <a class="link-btn link-btn--solid" href="https://chad-project-mu.vercel.app/" target="_blank" rel="noopener">Live demo <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <a class="link-btn" href="https://github.com/Harsh-jha23/Chad-Project" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 02 IDM-VTON -->
+            <article class="project" id="panel-idm" role="tabpanel" aria-labelledby="tab-idm" tabindex="0">
+              <div class="project__art art--idm">
+                <span class="art__watermark" aria-hidden="true">VTON</span>
+                <div class="idm-sheet">
+                  <div class="idm-sheet__bar" aria-hidden="true"><span>IDM-VTON / results</span><span>garment → person</span></div>
+                  <img src="assets/img/projects/idm-vton.webp" width="1600" height="704" alt="IDM-VTON qualitative results showing garments and people transformed into virtual try-on outputs" loading="lazy" decoding="async">
+                  <div class="idm-steps" aria-hidden="true">
+                    <span><b>01</b> Pose keypoints</span>
+                    <span><b>02</b> DensePose + parsing</span>
+                    <span><b>03</b> Diffusion try-on</span>
+                  </div>
+                </div>
+                <div class="sticker sticker--idm" aria-hidden="true">OpenPose + DensePose + human parsing</div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__meta">
+                  <span>02 / 05</span><span>Generative AI · Computer vision</span><span>2026</span>
+                </div>
+                <h3 class="project__title"><span class="project__name">IDM-VTON</span> <em>virtual try-on, wired end to end.</em></h3>
+                <div class="project__grid">
+                  <p class="project__lead">An upload-and-try-on web app that renders a chosen garment onto a person photo. I set up and adapted the open-source IDM-VTON diffusion pipeline and packaged it so someone else can actually run it.</p>
+                  <ul class="project__points">
+                    <li>Adapted the diffusion model to align and render garments realistically on a person image.</li>
+                    <li>Wired the preprocessing chain: OpenPose keypoints, DensePose and human parsing for garment masks.</li>
+                    <li>Packaged a reproducible setup — pinned dependencies, checkpoint layout and a Gradio upload-and-try-on UI.</li>
+                  </ul>
+                </div>
+                <div class="project__foot">
+                  <ul class="tags" aria-label="Tech stack">
+                    <li>PyTorch</li><li>Stable Diffusion</li><li>OpenPose</li><li>DensePose</li><li>ONNX Runtime</li><li>Gradio</li>
+                  </ul>
+                  <div class="project__links">
+                    <a class="link-btn link-btn--solid" href="https://github.com/Harsh-jha23/IDM-VTON" target="_blank" rel="noopener">View on GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 03 Churn Prediction -->
+            <article class="project" id="panel-churn" role="tabpanel" aria-labelledby="tab-churn" tabindex="0">
+              <div class="project__art art--churn">
+                <span class="art__watermark" aria-hidden="true">CHURN</span>
+                <div class="churn-card">
+                  <div class="churn-card__bar" aria-hidden="true"><span>Model / feed-forward ANN</span><span class="churn-pill">64 → 32 → 1</span></div>
+                  <svg class="churn-net" viewBox="0 0 640 330" role="img" aria-label="Diagram of a 64-32-1 artificial neural network with one highlighted path leading to the output node">
+                    <g class="net-lines">
+                      <line x1="130" y1="55" x2="320" y2="82"/><line x1="130" y1="55" x2="320" y2="137"/><line x1="130" y1="55" x2="320" y2="192"/><line x1="130" y1="55" x2="320" y2="247"/>
+                      <line x1="130" y1="110" x2="320" y2="82"/><line class="flow" x1="130" y1="110" x2="320" y2="137"/><line x1="130" y1="110" x2="320" y2="192"/><line x1="130" y1="110" x2="320" y2="247"/>
+                      <line x1="130" y1="165" x2="320" y2="82"/><line x1="130" y1="165" x2="320" y2="137"/><line x1="130" y1="165" x2="320" y2="192"/><line x1="130" y1="165" x2="320" y2="247"/>
+                      <line x1="130" y1="220" x2="320" y2="82"/><line x1="130" y1="220" x2="320" y2="137"/><line x1="130" y1="220" x2="320" y2="192"/><line x1="130" y1="220" x2="320" y2="247"/>
+                      <line x1="130" y1="275" x2="320" y2="82"/><line x1="130" y1="275" x2="320" y2="137"/><line x1="130" y1="275" x2="320" y2="192"/><line x1="130" y1="275" x2="320" y2="247"/>
+                      <line x1="320" y1="82" x2="510" y2="165"/><line class="flow" x1="320" y1="137" x2="510" y2="165"/><line x1="320" y1="192" x2="510" y2="165"/><line x1="320" y1="247" x2="510" y2="165"/>
+                    </g>
+                    <g class="net-nodes">
+                      <circle cx="130" cy="55" r="11"/><circle cx="130" cy="110" r="11"/><circle cx="130" cy="165" r="11"/><circle cx="130" cy="220" r="11"/><circle cx="130" cy="275" r="11"/>
+                      <circle cx="320" cy="82" r="11"/><circle cx="320" cy="137" r="11"/><circle cx="320" cy="192" r="11"/><circle cx="320" cy="247" r="11"/>
+                      <circle class="node-out" cx="510" cy="165" r="19"/>
+                    </g>
+                    <g class="net-labels">
+                      <text x="130" y="321">INPUT · 64</text>
+                      <text x="320" y="321">HIDDEN · 32</text>
+                      <text x="510" y="321">OUTPUT · 1</text>
+                    </g>
+                  </svg>
+                  <div class="churn-card__foot" aria-hidden="true"><span>10K records</span><span>EarlyStopping</span><span>Streamlit demo</span></div>
+                </div>
+                <div class="sticker sticker--churn" aria-hidden="true">TensorFlow / Keras</div>
+              </div>
+
+              <div class="project__info">
+                <div class="project__meta">
+                  <span>03 / 05</span><span>Machine learning · Tabular data</span><span>2025</span>
+                </div>
+                <h3 class="project__title"><span class="project__name">Churn Prediction</span> <em>an ANN that spots customers about to leave.</em></h3>
+                <div class="project__grid">
+                  <p class="project__lead">A small artificial neural network that predicts which bank customers are likely to churn, wrapped in a Streamlit app so predictions can be tested without touching code.</p>
+                  <ul class="project__points">
+                    <li>Trained a TensorFlow/Keras ANN (64-32-1) on 10K customer records with label/one-hot encoding and feature scaling.</li>
+                    <li>Used EarlyStopping to curb overfitting and tracked training curves in TensorBoard.</li>
+                    <li>Deployed it as an interactive Streamlit app with the fitted encoders and scaler persisted for inference.</li>
+                  </ul>
+                </div>
+                <div class="project__foot">
+                  <ul class="tags" aria-label="Tech stack">
+                    <li>TensorFlow</li><li>Keras</li><li>scikit-learn</li><li>Streamlit</li><li>TensorBoard</li>
+                  </ul>
+                  <div class="project__links">
+                    <a class="link-btn link-btn--solid" href="https://github.com/Harsh-jha23/ANN-Classification-Churn" target="_blank" rel="noopener">View on GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 04 Present-Me -->
+            <article class="project" id="panel-present" role="tabpanel" aria-labelledby="tab-present" tabindex="0">
+              <div class="project__art art--present">
+                <span class="art__watermark" aria-hidden="true">ATTEND</span>
+                <div class="phones phones--present">
+                  <div class="phone phone--present-b">
+                    <img src="assets/img/projects/presentme-2.webp" width="558" height="1232" alt="Present-Me attendance methods screen with manual, smart hotspot and video options" loading="lazy" decoding="async">
+                  </div>
+                  <div class="phone phone--present-a">
+                    <img src="assets/img/projects/presentme-1.webp" width="558" height="1232" alt="Present-Me teacher dashboard showing classes, students and average attendance" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="badge-round" aria-hidden="true"><span><b>100+</b><small>installs</small></span></div>
+                <div class="sticker sticker--present" aria-hidden="true"><span class="status-dot"></span> Live on Google Play</div>
+                <span class="art__edge-label" aria-hidden="true">Proxy-proof · Hotspot + fingerprint</span>
+              </div>
+
+              <div class="project__info">
+                <div class="project__meta">
+                  <span>04 / 05</span><span>Product · Flutter + Node.js</span><span>Mar 2025 — Present</span>
+                </div>
+                <h3 class="project__title"><span class="project__name">Present-Me</span> <em>proxy-proof attendance, live on Play.</em></h3>
+                <div class="project__grid">
+                  <p class="project__lead">A college attendance app that makes proxying pointless. Marks only count on the teacher's classroom hotspot after a fingerprint check — and it's live on Google Play with 100+ installs.</p>
+                  <ul class="project__points">
+                    <li>Shipped a Flutter + Node.js/Express app to the Google Play Store, iterating on it since March 2025.</li>
+                    <li>Made attendance proxy-proof: marks count only on the teacher's classroom hotspot after a fingerprint check.</li>
+                    <li>Built role-based access for students, teachers and HOD/Dean admins, with PDF and Excel attendance reports.</li>
+                  </ul>
+                </div>
+                <div class="project__foot">
+                  <ul class="tags" aria-label="Tech stack">
+                    <li>Flutter</li><li>Dart</li><li>Node.js</li><li>Express</li><li>Fingerprint auth</li><li>PDF + Excel</li>
+                  </ul>
+                  <div class="project__links">
+                    <a class="link-btn link-btn--solid" href="https://play.google.com/store/apps/details?id=com.presentme.app" target="_blank" rel="noopener">Google Play <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                    <a class="link-btn" href="https://github.com/Harsh-jha23/Present-me" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 05 AgriDirect -->
+            <article class="project" id="panel-agri" role="tabpanel" aria-labelledby="tab-agri" tabindex="0">
+              <div class="project__art art--agri">
+                <span class="art__watermark" aria-hidden="true">AGRI</span>
+                <div class="phones phones--agri">
+                  <div class="phone phone--agri-b">
+                    <img src="assets/img/projects/agri-login.webp" width="540" height="1200" alt="AgriDirect sign-in screen with Farmer and Buyer roles" loading="lazy" decoding="async">
+                  </div>
+                  <div class="phone phone--agri-a">
+                    <img src="assets/img/projects/agri-products.webp" width="540" height="1200" alt="AgriDirect farmer product listing screen with produce, stock and prices in rupees" loading="lazy" decoding="async">
+                  </div>
+                </div>
+                <div class="badge-pill" aria-hidden="true">
+                  <svg class="icon"><use href="#i-leaf"/></svg>
+                  <span><b>Farmer ↔ Buyer</b><small>No middle layer</small></span>
+                </div>
+                <div class="sticker sticker--agri" aria-hidden="true">Listings · orders · in-app chat</div>
+                <span class="art__edge-label" aria-hidden="true">Flutter · Firebase · Cloudinary</span>
+              </div>
+
+              <div class="project__info">
+                <div class="project__meta">
+                  <span>05 / 05</span><span>Product · Flutter + Firebase</span><span>2026</span>
+                </div>
+                <h3 class="project__title"><span class="project__name">AgriDirect</span> <em>a direct line from farmer to buyer.</em></h3>
+                <div class="project__grid">
+                  <p class="project__lead">A two-sided marketplace that connects farmers directly with buyers — fresh produce listings, orders and in-app chat, without the middle layer.</p>
+                  <ul class="project__points">
+                    <li>Built a two-sided Flutter marketplace with product listings, orders and real-time in-app chat.</li>
+                    <li>Backed it with Firebase Auth and Cloud Firestore security rules, plus location-aware listings via Geolocator.</li>
+                    <li>Wrote a Node.js image service on Cloudinary for product photos, with a migration script for existing images.</li>
+                  </ul>
+                </div>
+                <div class="project__foot">
+                  <ul class="tags" aria-label="Tech stack">
+                    <li>Flutter</li><li>Dart</li><li>Firebase Auth</li><li>Cloud Firestore</li><li>Geolocator</li><li>Node.js</li><li>Cloudinary</li>
+                  </ul>
+                  <div class="project__links">
+                    <a class="link-btn link-btn--solid" href="https://github.com/Harsh-jha23/agriDirect" target="_blank" rel="noopener">View on GitHub <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= ABOUT ============================= -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <span class="about__watermark" aria-hidden="true">CURIOUS</span>
+      <div class="container about__container">
+        <div class="about__top">
+          <span class="eyebrow eyebrow--light"><i>02</i> About &amp; toolkit</span>
+          <span class="about__note">(A quick introduction)</span>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__story">
+            <h2 class="section-title section-title--light reveal" id="about-title">Curious by default.<br><em>Hands-on</em> by habit.</h2>
+            <p class="about__lead reveal" style="--delay:.06s">I'm Harsh — an IT undergrad who likes understanding how intelligent systems work under the hood, then shipping them in a form people can actually use.</p>
+            <p class="about__p reveal" style="--delay:.1s">At Guru Ghasidas Vishwavidyalaya, my work sits between AI research and product engineering. One week I'm writing attention layers and tokenizers; the next I'm wiring REST APIs, tuning a Tailwind interface or chasing a layout bug on a phone.</p>
+            <p class="about__p reveal" style="--delay:.14s">That instinct has taken me from pretraining a Hinglish language model on free Kaggle TPUs to putting a proxy-proof attendance app on Google Play. Outside class, I'm a member of GDG on Campus at GGV, where I join hackathons, study jams and open-source code reviews.</p>
+
+            <div class="about__now reveal" style="--delay:.18s">
+              <div class="now-card">
+                <span class="now-card__label">Currently</span>
+                <strong>Web Developer Intern</strong>
+                <span>Guru Ghasidas Vishwavidyalaya</span>
+              </div>
+              <div class="now-card">
+                <span class="now-card__label">Exploring</span>
+                <strong>LLM systems &amp; RAG</strong>
+                <span>Diffusion models, applied ML</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="toolkit reveal" aria-label="Skills and tools" style="--delay:.1s">
+            <div class="toolkit__head">
+              <span class="toolkit__title">Toolkit</span>
+              <span class="toolkit__count">/ 07 stacks</span>
+            </div>
+            <dl class="toolkit__list">
+              <div class="toolkit__row">
+                <dt>Languages</dt>
+                <dd><span>Python</span><span>C++</span><span>Dart</span><span>JavaScript</span><span>SQL</span></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>AI / ML</dt>
+                <dd><span>PyTorch</span><span>TensorFlow / Keras</span><span>scikit-learn</span><span>Transformers</span><span>Diffusers</span><span>ONNX</span><span>OpenPose</span><span>DensePose</span></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>LLM engineering</dt>
+                <dd><span>Tokenizers (BPE)</span><span>SFT</span><span>DPO</span><span>RAG</span><span>LangChain</span><span>Prompt engineering</span><span>Hugging Face</span></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Full-stack &amp; serving</dt>
+                <dd><span>FastAPI</span><span>Gradio</span><span>Streamlit</span><span>Node.js</span><span>Express</span><span>REST APIs</span><span>Flutter</span><span>Tailwind</span></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Data &amp; cloud</dt>
+                <dd><span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>AWS (S3, DynamoDB)</span><span>Firebase</span><span>Cloudinary</span><span>Vercel</span></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Security</dt>
+                <dd><span>Nmap</span><span>Wireshark</span><span>Burp Suite</span><span>Metasploit</span><span>Kali Linux</span></dd>
+              </div>
+              <div class="toolkit__row">
+                <dt>Everyday tools</dt>
+                <dd><span>Git</span><span>Jupyter</span><span>Google Colab</span><span>Kaggle</span><span>TensorBoard</span></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= EXPERIENCE ============================= -->
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__top">
+            <span class="eyebrow"><i>03</i> Experience &amp; education</span>
+            <span class="section-head__note">Learning by building · 2024 — Present</span>
+          </div>
+          <h2 class="section-title reveal" id="experience-title">Where I've <em>learned</em><br>by doing.</h2>
+          <div class="section-head__bottom reveal" style="--delay:.08s">
+            <p>Internships, campus work and a lot of shipping in short iterations. One common thread: turn an open-ended problem into something people can use.</p>
+          </div>
+        </header>
+
+        <div class="exp__grid">
+          <aside class="edu-wrap reveal">
+            <div class="edu-card">
+              <div class="edu-card__top">
+                <span class="edu-card__label">Education</span>
+                <span class="edu-card__year">2023 — 2027</span>
+              </div>
+              <div class="edu-card__cgpa" aria-label="CGPA 7.94 out of 10">
+                <span class="edu-card__num">7.94</span>
+                <span class="edu-card__den">/ 10<br>CGPA</span>
+              </div>
+              <h3>B.Tech in Information Technology</h3>
+              <p class="edu-card__uni">Guru Ghasidas Vishwavidyalaya<br><span>(Central University) · Bilaspur, India</span></p>
+              <div class="edu-card__foot">
+                <span>Oct 2023 — May 2027</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg>
+              </div>
+            </div>
+          </aside>
+
+          <ol class="timeline">
+            <li class="timeline__item reveal">
+              <div class="timeline__meta">
+                <span class="timeline__num">01</span>
+                <span class="timeline__date">2025 — Present</span>
+                <span class="timeline__place">Onsite · Bilaspur, IN</span>
+              </div>
+              <div class="timeline__body">
+                <h3>Web Developer Intern <span>· under an Associate Professor</span></h3>
+                <p class="timeline__org">Guru Ghasidas Vishwavidyalaya</p>
+                <ul class="timeline__points">
+                  <li>Building React + Node.js web tools for research-oriented systems used by faculty and students.</li>
+                  <li>Turning research workflows into usable interfaces: REST APIs for data access and responsive Tailwind UIs.</li>
+                  <li>Scoping requirements directly with faculty and shipping features in short iterations.</li>
+                </ul>
+                <p class="timeline__stack">React · Node.js · Tailwind · REST APIs</p>
+              </div>
+            </li>
+
+            <li class="timeline__item reveal" style="--delay:.05s">
+              <div class="timeline__meta">
+                <span class="timeline__num">02</span>
+                <span class="timeline__date">Oct — Nov 2024</span>
+                <span class="timeline__place">Remote · Certificate</span>
+              </div>
+              <div class="timeline__body">
+                <h3>Cybersecurity Intern <span>· Virtual</span></h3>
+                <p class="timeline__org">C-DAC Noida · Cyber Gyan Project</p>
+                <ul class="timeline__points">
+                  <li>Completed a 6-week virtual internship in ethical hacking and penetration testing at C-DAC (MeitY, Govt. of India).</li>
+                  <li>Ran reconnaissance and network scanning with Nmap and Wireshark on Kali Linux to map hosts, open ports and services.</li>
+                  <li>Tested web apps against the OWASP Top 10 with Burp Suite; exploited known vulnerabilities with Metasploit in sandboxed labs.</li>
+                </ul>
+                <p class="timeline__stack">Nmap · Wireshark · Burp Suite · Metasploit · Kali Linux</p>
+              </div>
+            </li>
+
+            <li class="timeline__item reveal" style="--delay:.1s">
+              <div class="timeline__meta">
+                <span class="timeline__num">03</span>
+                <span class="timeline__date">2024 — Present</span>
+                <span class="timeline__place">Bilaspur, IN</span>
+              </div>
+              <div class="timeline__body">
+                <h3>Member <span>· Google Developer Group on Campus</span></h3>
+                <p class="timeline__org">GDGC · Guru Ghasidas Vishwavidyalaya</p>
+                <ul class="timeline__points">
+                  <li>Taking part in technical workshops, hackathons and dev sessions run by GDG on Campus at GGV.</li>
+                  <li>Collaborating with peers on full-stack and open-source projects via GitHub pull requests and code reviews.</li>
+                  <li>Exploring Google AI/ML tooling (TensorFlow, Gemini API) at study jams and build sessions.</li>
+                </ul>
+                <p class="timeline__stack">Open source · TensorFlow · Gemini API · Hackathons</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <a class="lab-card reveal" href="https://github.com/Harsh-jha23" target="_blank" rel="noopener">
+          <div class="lab-card__who">
+            <img class="lab-card__avatar" src="assets/img/avatar.webp" width="320" height="320" alt="Harsh Kumar's GitHub avatar" loading="lazy" decoding="async">
+            <div>
+              <span class="lab-card__label">More in the lab</span>
+              <h3>Public repos, experiments and build logs.</h3>
+              <p>From the full Chad write-up to ML notebooks — the work in progress lives on GitHub.</p>
+            </div>
+          </div>
+          <div class="lab-card__go">
+            <span>github.com/Harsh-jha23</span>
+            <i aria-hidden="true"><svg class="icon"><use href="#i-up-right"/></svg></i>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACT ============================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <span class="contact__watermark" aria-hidden="true">HELLO</span>
+      <div class="container contact__container">
+        <div class="contact__top">
+          <span class="eyebrow eyebrow--ink"><i>04</i> Contact</span>
+          <span class="contact__status"><span class="dot dot--ink" aria-hidden="true"></span> Bilaspur, IN <span class="meta-sep">·</span> <span data-ist>--:--</span> IST</span>
+        </div>
+
+        <h2 class="contact__title reveal" id="contact-title">Let's build<br>something <em>useful.</em></h2>
+
+        <div class="contact__grid">
+          <p class="contact__lead reveal" style="--delay:.06s">Whether it's an internship, a research problem or a side project with real users, I'd love to hear about it. Email is the fastest way to reach me — I'll get back to you as soon as I can.</p>
+
+          <div class="contact__email-wrap reveal" style="--delay:.1s">
+            <span class="contact__label">Write to me</span>
+            <a class="contact__email" href="mailto:kumarjhaharsh5@gmail.com">kumarjhaharsh5@gmail.com <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg></a>
+            <button class="copy-btn" id="copy-email" type="button" data-copy="kumarjhaharsh5@gmail.com">
+              <svg class="icon copy-btn__copy" aria-hidden="true"><use href="#i-copy"/></svg>
+              <svg class="icon copy-btn__check" aria-hidden="true"><use href="#i-check"/></svg>
+              <span class="copy-btn__text" aria-live="polite">Copy email</span>
+            </button>
+          </div>
+        </div>
+
+        <ul class="contact__links reveal" style="--delay:.14s">
+          <li>
+            <a href="https://www.linkedin.com/in/harsh-kumar-91071529a/" target="_blank" rel="noopener">
+              <span class="contact__link-main"><span class="contact__link-key">A</span> LinkedIn</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/Harsh-jha23" target="_blank" rel="noopener">
+              <span class="contact__link-main"><span class="contact__link-key">B</span> GitHub</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://play.google.com/store/apps/details?id=com.presentme.app" target="_blank" rel="noopener">
+              <span class="contact__link-main"><span class="contact__link-key">C</span> Google Play</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+919798490734">
+              <span class="contact__link-main"><span class="contact__link-key">D</span> +91 97984 90734</span>
+              <svg class="icon" aria-hidden="true"><use href="#i-up-right"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <a class="brand brand--footer" href="#top" aria-label="Harsh Kumar — back to top">
+        <span class="brand__mark" aria-hidden="true">HK</span>
+        <span class="brand__name">Harsh Kumar</span>
+      </a>
+      <p class="site-footer__note">Hand-coded with semantic HTML, CSS &amp; vanilla JS. No template, no page builder.</p>
+      <div class="site-footer__meta">
+        <span>© 2026 Harsh Kumar</span>
+        <span>Bilaspur, IN <span class="meta-sep">·</span> <span data-ist>--:--</span> IST</span>
+        <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

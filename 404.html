@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page not found — Harsh Kumar</title>
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#F3EFE5">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/BricolageGrotesque-Latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    .nf-wrap { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+    .nf-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: min(100% - 40px, 1240px); margin: 0 auto; padding: 22px 0; border-bottom: 1px solid var(--line); font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    .nf-bar a { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+    .nf { flex: 1; display: flex; flex-direction: column; justify-content: center; width: min(100% - 40px, 1240px); margin: 0 auto; padding: clamp(40px, 8vw, 96px) 0; }
+    .nf__kicker { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent-deep); }
+    .nf__num { margin: 0; font-size: clamp(6rem, 24vw, 17rem); font-weight: 800; line-height: 0.78; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: clamp(2px, 0.35vw, 4px) var(--ink); user-select: none; }
+    .nf__title { margin: clamp(-8px, -1.2vw, -18px) 0 0; font-size: clamp(2.3rem, 7vw, 5.8rem); font-weight: 800; line-height: 0.95; letter-spacing: -0.045em; }
+    .nf__title em { display: inline-block; font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--accent-deep); }
+    .nf__row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 48px; margin-top: clamp(24px, 3.4vw, 44px); }
+    .nf__text { max-width: 46ch; margin: 0; font-size: clamp(1rem, 1.4vw, 1.14rem); line-height: 1.6; color: var(--muted); }
+    .nf__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .nf__foot { width: min(100% - 40px, 1240px); margin: 0 auto; padding: 18px 0 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    @media (max-width: 640px) { .nf-bar { font-size: 9.6px; } .nf__actions .btn { flex: 1 1 auto; } }
+  </style>
+</head>
+<body>
+  <div class="nf-wrap">
+    <header class="nf-bar">
+      <a href="/" aria-label="Harsh Kumar — home">
+        <span class="brand__mark" aria-hidden="true">HK</span>
+        <span>Harsh Kumar</span>
+      </a>
+      <span>Error 404 — Off the map</span>
+    </header>
+
+    <main class="nf">
+      <p class="nf__kicker"><span class="status-dot" aria-hidden="true"></span>Lost, but not far from home</p>
+      <p class="nf__num" aria-hidden="true">404</p>
+      <h1 class="nf__title">This page <em>wandered off.</em></h1>
+      <div class="nf__row">
+        <p class="nf__text">The link may be old, or the page may have moved. Everything worth seeing — the work, the toolkit, the story — is one click away.</p>
+        <div class="nf__actions">
+          <a class="btn btn--primary" href="/">
+            Back to the portfolio
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="/#work">See selected work</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="nf__foot">
+      <span>Harsh Kumar — Portfolio / Vol. 01</span>
+      <span>Bilaspur, India · <a href="mailto:kumarjhaharsh5@gmail.com" style="color:inherit">kumarjhaharsh5@gmail.com</a></span>
+    </footer>
+  </div>
+</body>
+</html>
