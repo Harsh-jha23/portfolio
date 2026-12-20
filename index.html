@@ -10,20 +10,20 @@
   <meta name="color-scheme" content="light">
 
   <!-- Canonical + Open Graph / social. Absolute URLs point at the live custom domain. -->
-  <link rel="canonical" href="https://harsh-portfolio.xyz/">
+  <link rel="canonical" href="https://www.harsh-portfolio.xyz/">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="Harsh Kumar">
-  <meta property="og:url" content="https://harsh-portfolio.xyz/">
+  <meta property="og:url" content="https://www.harsh-portfolio.xyz/">
   <meta property="og:title" content="Harsh Kumar — AI &amp; Full-Stack Engineer">
   <meta property="og:description" content="I build AI systems from first principles — and ship them as products people actually use.">
-  <meta property="og:image" content="https://harsh-portfolio.xyz/assets/img/og-image.jpg">
+  <meta property="og:image" content="https://www.harsh-portfolio.xyz/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Harsh Kumar — AI &amp; Full-Stack Engineer, with portrait and toolkit strip">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Harsh Kumar — AI &amp; Full-Stack Engineer">
   <meta name="twitter:description" content="I build AI systems from first principles — and ship them as products people actually use.">
-  <meta name="twitter:image" content="https://harsh-portfolio.xyz/assets/img/og-image.jpg">
+  <meta name="twitter:image" content="https://www.harsh-portfolio.xyz/assets/img/og-image.jpg">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/BricolageGrotesque-Latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,8 +39,8 @@
     "jobTitle": "AI & Full-Stack Developer",
     "email": "mailto:kumarjhaharsh5@gmail.com",
     "telephone": "+91-9798490734",
-    "url": "https://harsh-portfolio.xyz/",
-    "image": "https://harsh-portfolio.xyz/assets/img/og-image.jpg",
+    "url": "https://www.harsh-portfolio.xyz/",
+    "image": "https://www.harsh-portfolio.xyz/assets/img/og-image.jpg",
     "sameAs": [
       "https://github.com/Harsh-jha23",
       "https://www.linkedin.com/in/harsh-kumar-91071529a/"
@@ -192,7 +192,7 @@
 
           <div class="hero__pitch">
             <p class="hero__tagline">I build AI systems from first principles — and ship them as products people <em>actually use.</em></p>
-            <p class="hero__copy">I'm Harsh, an Information Technology undergrad at Guru Ghasidas Vishwavidyalaya, Bilaspur. I've co-built a ~100M-parameter Hinglish language model, shipped a Flutter app past 100+ installs on Google Play, and currently build research tools for faculty.</p>
+            <p class="hero__copy">I'm Harsh, an Information Technology undergrad at Guru Ghasidas Vishwavidyalaya, Bilaspur. I work on AI and full-stack projects, often in a team: the browser API layer behind a ~100M-parameter Hinglish language model, Flutter apps (one live on Google Play with 100+ installs), and the interfaces around them. I also build research tools for faculty.</p>
             <div class="hero__actions">
               <a class="btn btn--primary" href="#work"><span>Explore selected work</span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></a>
               <a class="btn btn--ghost" href="assets/docs/Harsh_Kumar_Resume.pdf" download="Harsh_Kumar_Resume.pdf"><span>Download résumé</span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
@@ -210,7 +210,7 @@
             <dd>100+</dd>
           </div>
           <div class="stat">
-            <dt>Projects shipped end-to-end</dt>
+            <dt>Selected projects</dt>
             <dd>05</dd>
           </div>
           <div class="stat">
@@ -240,9 +240,9 @@
             <span class="eyebrow"><i>01</i> Selected work</span>
             <span class="section-head__note">Five builds · 2025 — 2026</span>
           </div>
-          <h2 class="section-title reveal" id="work-title">Things I've <em>shipped.</em></h2>
+          <h2 class="section-title reveal" id="work-title">Things I've <em>worked on.</em></h2>
           <div class="section-head__bottom reveal" style="--delay:.08s">
-            <p>From a language model trained on free TPUs to a college app on Google Play — a few projects I'm proud of, explained the way I'd tell a friend.</p>
+            <p>From a language model trained on free TPUs to a college app on Google Play, a few team and solo projects I'm proud to have worked on.</p>
             <span class="section-head__hint" aria-hidden="true">Pick a project <svg class="icon"><use href="#i-down"/></svg></span>
           </div>
         </header>
@@ -310,11 +310,11 @@
                 </div>
                 <h3 class="project__title"><span class="project__name">Chad</span> <em>a Hinglish LLM, built from scratch.</em></h3>
                 <div class="project__grid">
-                  <p class="project__lead">A ~100M-parameter Llama-style language model that chats in Romanized Hinglish. We built every layer ourselves — tokenizer, pretraining, alignment and interface — to understand how a modern LLM really works.</p>
+                  <p class="project__lead">A ~100M-parameter Llama-style language model that chats in Romanized Hinglish. Arjun Verma built every layer from scratch (tokenizer, pretraining, alignment and interface) to understand how a modern LLM really works; I integrated the Hugging Face API behind the browser chat.</p>
                   <ul class="project__points">
-                    <li>Co-built the decoder by hand: RoPE, grouped-query attention, SwiGLU, RMSNorm, 12 layers and a 1K context window.</li>
-                    <li>Trained a 32K byte-level BPE tokenizer and pretrained on a 4.13B-token Hinglish corpus on free Kaggle TPUs.</li>
-                    <li>Aligned it with SFT on teacher-distilled chats, then DPO; exported to int8 ONNX so the chat demo runs fully in the browser (≈78 tok/s on WASM).</li>
+                    <li>Original author Arjun Verma built the decoder by hand (RoPE, grouped-query attention, SwiGLU, RMSNorm, 12 layers, 1K context) and trained a 32K byte-level BPE tokenizer on a 4.13B-token Hinglish corpus using free Kaggle TPUs.</li>
+                    <li>My contribution: connected the browser chat to a Hugging Face Space API and improved streaming response handling, replacing the earlier client-side-only inference path.</li>
+                    <li>Earlier work by Arjun Verma: SFT on teacher-distilled chats, then DPO, and an int8 ONNX export so the demo could run fully in the browser (~78 tok/s on WASM).</li>
                   </ul>
                 </div>
                 <div class="project__foot">
@@ -351,11 +351,11 @@
                 </div>
                 <h3 class="project__title"><span class="project__name">IDM-VTON</span> <em>virtual try-on, wired end to end.</em></h3>
                 <div class="project__grid">
-                  <p class="project__lead">An upload-and-try-on web app that renders a chosen garment onto a person photo. I set up and adapted the open-source IDM-VTON diffusion pipeline and packaged it so someone else can actually run it.</p>
+                  <p class="project__lead">A shared copy of the open-source IDM-VTON virtual try-on diffusion pipeline (yisol/IDM-VTON). I cleaned the repository for sharing: removed the large checkpoints from the current tree, added the required CC BY-NC-SA 4.0 license and rewrote the setup docs.</p>
                   <ul class="project__points">
-                    <li>Adapted the diffusion model to align and render garments realistically on a person image.</li>
-                    <li>Wired the preprocessing chain: OpenPose keypoints, DensePose and human parsing for garment masks.</li>
-                    <li>Packaged a reproducible setup — pinned dependencies, checkpoint layout and a Gradio upload-and-try-on UI.</li>
+                    <li>Original authors: diffusion model, IP-Adapter, OpenPose / DensePose / human-parsing preprocessing and the Gradio demo (CC BY-NC-SA 4.0, non-commercial).</li>
+                    <li>My changes: removed large model weights from the current tree, added .gitignore entries and documented downloading checkpoints from Hugging Face.</li>
+                    <li>Added the license file and rewrote the README around the actual repository layout, installation and Gradio demo.</li>
                   </ul>
                 </div>
                 <div class="project__foot">
@@ -402,15 +402,15 @@
 
               <div class="project__info">
                 <div class="project__meta">
-                  <span>03 / 05</span><span>Machine learning · Tabular data</span><span>2025</span>
+                  <span>03 / 05</span><span>Machine learning · Tutorial project</span><span>2025</span>
                 </div>
                 <h3 class="project__title"><span class="project__name">Churn Prediction</span> <em>an ANN that spots customers about to leave.</em></h3>
                 <div class="project__grid">
-                  <p class="project__lead">A small artificial neural network that predicts which bank customers are likely to churn, wrapped in a Streamlit app so predictions can be tested without touching code.</p>
+                  <p class="project__lead">A small artificial neural network that predicts which bank customers are likely to churn, wrapped in a Streamlit app. Built while following Krish Naik's ANN tutorial (krishnaik06/ANN-Classification-Churn, GPL-3.0); this is my annotated re-upload with a rewritten README.</p>
                   <ul class="project__points">
-                    <li>Trained a TensorFlow/Keras ANN (64-32-1) on 10K customer records with label/one-hot encoding and feature scaling.</li>
-                    <li>Used EarlyStopping to curb overfitting and tracked training curves in TensorBoard.</li>
-                    <li>Deployed it as an interactive Streamlit app with the fitted encoders and scaler persisted for inference.</li>
+                    <li>Tutorial model: TensorFlow/Keras ANN (64-32-1) on 10K customer records with label/one-hot encoding and feature scaling.</li>
+                    <li>Uses EarlyStopping and TensorBoard tracking for training runs.</li>
+                    <li>Ships with a Streamlit inference app and persisted encoders and scaler.</li>
                   </ul>
                 </div>
                 <div class="project__foot">
@@ -447,11 +447,11 @@
                 </div>
                 <h3 class="project__title"><span class="project__name">Present-Me</span> <em>proxy-proof attendance, live on Play.</em></h3>
                 <div class="project__grid">
-                  <p class="project__lead">A college attendance app that makes proxying pointless. Marks only count on the teacher's classroom hotspot after a fingerprint check — and it's live on Google Play with 100+ installs.</p>
+                  <p class="project__lead">A college attendance app built by a team: marks count on the teacher's classroom hotspot after a fingerprint check, and the app is live on Google Play with 100+ installs. The app credits "Developed by Pravesh" (@pravesh1731); the Flutter client is mirrored in my repository.</p>
                   <ul class="project__points">
-                    <li>Shipped a Flutter + Node.js/Express app to the Google Play Store, iterating on it since March 2025.</li>
-                    <li>Made attendance proxy-proof: marks count only on the teacher's classroom hotspot after a fingerprint check.</li>
-                    <li>Built role-based access for students, teachers and HOD/Dean admins, with PDF and Excel attendance reports.</li>
+                    <li>Flutter app with a Node.js/Express + Firebase backend (the admin panel lives in the team's separate repository), live on Google Play since 2025.</li>
+                    <li>Marks are accepted only on the teacher's classroom hotspot after a biometric check, raising the bar against proxy attendance.</li>
+                    <li>Role-based access for students and teachers, with PDF and Excel attendance reports.</li>
                   </ul>
                 </div>
                 <div class="project__foot">
@@ -492,11 +492,11 @@
                 </div>
                 <h3 class="project__title"><span class="project__name">AgriDirect</span> <em>a direct line from farmer to buyer.</em></h3>
                 <div class="project__grid">
-                  <p class="project__lead">A two-sided marketplace that connects farmers directly with buyers — fresh produce listings, orders and in-app chat, without the middle layer.</p>
+                  <p class="project__lead">A two-sided marketplace that connects farmers directly with buyers — fresh produce listings, orders and in-app chat, without the middle layer. This repository copy is based on the AgriDirect team app (upstream: pravesh1731/agriDirect; team repo: kritika1265/AgriDirect).</p>
                   <ul class="project__points">
-                    <li>Built a two-sided Flutter marketplace with product listings, orders and real-time in-app chat.</li>
-                    <li>Backed it with Firebase Auth and Cloud Firestore security rules, plus location-aware listings via Geolocator.</li>
-                    <li>Wrote a Node.js image service on Cloudinary for product photos, with a migration script for existing images.</li>
+                    <li>Two-sided Flutter marketplace with product listings, orders and real-time in-app chat.</li>
+                    <li>Firebase Auth and Cloud Firestore security rules, plus location-aware listings via Geolocator.</li>
+                    <li>Cloudinary image uploads for product photos, with Firebase Admin backfill scripts (migrate_products.js, backfill_chats.js).</li>
                   </ul>
                 </div>
                 <div class="project__foot">
@@ -528,8 +528,8 @@
           <div class="about__story">
             <h2 class="section-title section-title--light reveal" id="about-title">Curious by default.<br><em>Hands-on</em> by habit.</h2>
             <p class="about__lead reveal" style="--delay:.06s">I'm Harsh — an IT undergrad who likes understanding how intelligent systems work under the hood, then shipping them in a form people can actually use.</p>
-            <p class="about__p reveal" style="--delay:.1s">At Guru Ghasidas Vishwavidyalaya, my work sits between AI research and product engineering. One week I'm writing attention layers and tokenizers; the next I'm wiring REST APIs, tuning a Tailwind interface or chasing a layout bug on a phone.</p>
-            <p class="about__p reveal" style="--delay:.14s">That instinct has taken me from pretraining a Hinglish language model on free Kaggle TPUs to putting a proxy-proof attendance app on Google Play. Outside class, I'm a member of GDG on Campus at GGV, where I join hackathons, study jams and open-source code reviews.</p>
+            <p class="about__p reveal" style="--delay:.1s">At Guru Ghasidas Vishwavidyalaya, my work sits between AI research and product engineering. One week I'm studying attention layers and tokenizers; the next I'm wiring REST APIs, tuning a Tailwind interface or chasing a layout bug on a phone.</p>
+            <p class="about__p reveal" style="--delay:.14s">That instinct has taken me from the API layer of a Hinglish language model pretrained on free Kaggle TPUs to web interfaces for a Flutter attendance app live on Google Play. Outside class, I'm a member of GDG on Campus at GGV, where I join hackathons, study jams and open-source code reviews.</p>
 
             <div class="about__now reveal" style="--delay:.18s">
               <div class="now-card">

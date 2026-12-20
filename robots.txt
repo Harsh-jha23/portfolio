@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://harsh-portfolio.xyz/sitemap.xml
+Sitemap: https://www.harsh-portfolio.xyz/sitemap.xml

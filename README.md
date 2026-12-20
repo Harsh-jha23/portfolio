@@ -4,7 +4,7 @@ A hand-built, single-page portfolio for **Harsh Kumar** — AI & full-stack deve
 
 No framework, no build step, no template. Just semantic HTML, hand-written CSS and a small vanilla JS file. Fonts, images and the résumé are all stored locally, so the site works offline and from any static host.
 
-- **Live:** <https://harsh-portfolio-ten-dusky.vercel.app> (custom domain `harsh-portfolio.xyz` is attached to the Vercel project and goes live once its DNS records are updated at GoDaddy)
+- **Live:** <https://www.harsh-portfolio.xyz/> (Vercel custom domain; the apex redirects to `www`. Fallback: <https://harsh-portfolio-ten-dusky.vercel.app>)
 - **Source:** <https://github.com/Harsh-jha23/portfolio>
 
 ---
@@ -18,7 +18,7 @@ Double-click `index.html`. Everything (fonts, styles, scripts, images) uses rela
 **Option 2 — run a tiny local server** (recommended, and closer to how it behaves when deployed)
 
 ```powershell
-cd C:\Users\Kumar\portfolio
+cd path\to\portfolio
 python -m http.server 4173
 # then open http://127.0.0.1:4173/
 ```
@@ -34,7 +34,7 @@ portfolio/
 ├─ index.html                      # all page content and inline SVG icons / cover art
 ├─ 404.html                        # on-brand "page not found" page (served automatically by Vercel)
 ├─ robots.txt                      # allow all crawlers, point to the sitemap
-├─ sitemap.xml                     # single-URL sitemap for https://harsh-portfolio.xyz/
+├─ sitemap.xml                     # single-URL sitemap for https://www.harsh-portfolio.xyz/
 ├─ vercel.json                     # cache + security headers for Vercel
 ├─ .gitignore
 ├─ README.md
@@ -55,7 +55,7 @@ portfolio/
 Page sections, in order:
 
 1. **Hero** — oversized name, tilted portrait with rotating "B.Tech IT '27 · GGU" badge, short pitch, four factual stats, scrolling toolkit strip.
-2. **Selected Work (01)** — five projects (Chad, IDM-VTON, Churn Prediction, Present-Me, AgriDirect) with an accessible tab index on desktop and scrollable pill tabs on tablet/mobile. Each project has a bespoke cover plate built around a real screenshot or an honest diagram.
+2. **Selected Work (01)** — five projects (Chad, IDM-VTON, Churn Prediction, Present-Me, AgriDirect), with roles and upstream credits stated on each panel, using an accessible tab index on desktop and scrollable pill tabs on tablet/mobile. Each project has a bespoke cover plate built around a real screenshot or an honest diagram.
 3. **About & Toolkit (02)** — short bio, "Currently / Exploring" cards, and a 7-row toolkit card.
 4. **Experience & Education (03)** — CGPA card plus the three roles from the résumé (Web Developer Intern, Cybersecurity Intern, GDGC member), then a GitHub callout.
 5. **Contact (04)** — email with copy-to-clipboard button, LinkedIn, GitHub, Google Play and phone.
@@ -63,7 +63,7 @@ Page sections, in order:
 
 ---
 
-## Content sources (nothing invented)
+## Content sources and attribution
 
 All copy is based on the résumé (`assets/docs/Harsh_Kumar_Resume.pdf`) and the public GitHub account [`Harsh-jha23`](https://github.com/Harsh-jha23):
 
@@ -88,7 +88,7 @@ Everything is plain text and commented.
 - **Project cover art** is composed in CSS using container-query units (`cqw`), so each plate scales as a unit with its own width. Theme blocks are under `/* ----- Project cover plates ----- */`. Small-screen tweaks are at the bottom of the stylesheet inside `@container (max-width: 560px)`.
 - **Résumé** — replace `assets/docs/Harsh_Kumar_Resume.pdf` with an updated file of the same name.
 - **Portrait** — replace `assets/img/portrait.webp` (4:5 crop works best).
-- **Social share image** — replace `assets/img/og-image.jpg` (1200 × 630). The canonical URL, `og:url`, `og:image`, `twitter:image` and JSON-LD `url` / `image` in `index.html` already point at `https://harsh-portfolio.xyz/`. If you move to a different domain, find-and-replace that host in `index.html`.
+- **Social share image** — replace `assets/img/og-image.jpg` (1200 × 630). The canonical URL, `og:url`, `og:image`, `twitter:image` and JSON-LD `url` / `image` in `index.html` already point at `https://www.harsh-portfolio.xyz/`. If you move to a different domain, find-and-replace that host in `index.html`.
 
 ### Updating the live clock
 
@@ -116,7 +116,7 @@ It is a static folder, so any static host works with zero configuration.
 - Redeploy from this folder after editing:
 
   ```powershell
-  cd C:\Users\Kumar\portfolio
+  cd path\to\portfolio
   npx vercel deploy --prod --yes --project harsh-portfolio
   ```
 
@@ -124,16 +124,7 @@ It is a static folder, so any static host works with zero configuration.
 
 **Custom domain (`harsh-portfolio.xyz`)**
 
-The domain is registered at GoDaddy and its DNS is managed there (`ns43/ns44.domaincontrol.com`). It is already added to the Vercel project (apex + `www` → 308 redirect to apex) and is waiting on these DNS records at GoDaddy:
-
-| Type | Name | Value | Purpose |
-| --- | --- | --- | --- |
-| TXT | `_vercel` | `vc-domain-verify=harsh-portfolio.xyz,7cf36c765966f554d070` | verify apex ownership |
-| TXT | `_vercel` | `vc-domain-verify=www.harsh-portfolio.xyz,48bac24f0b930c506a0e` | verify `www` ownership |
-| A | `@` | `76.76.21.21` | point apex at Vercel |
-| CNAME | `www` | `cname.vercel-dns.com` | point `www` at Vercel |
-
-Until those records are changed at GoDaddy, the domain keeps serving the previous site and the new portfolio stays on the `.vercel.app` URL. After the records propagate, check with `npx vercel domains inspect harsh-portfolio.xyz` (or `npx vercel domains verify harsh-portfolio.xyz`).
+Live. `https://www.harsh-portfolio.xyz/` serves the site and the apex `https://harsh-portfolio.xyz/` returns a 308 redirect to `www`. Canonical, Open Graph, JSON-LD, `robots.txt` and `sitemap.xml` all use `https://www.harsh-portfolio.xyz/`.
 
 **Other hosts**
 
@@ -148,4 +139,5 @@ Until those records are changed at GoDaddy, the domain keeps serving the previou
 - **Fonts**: [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif), [DM Mono](https://fonts.google.com/specimen/DM+Mono) — all SIL Open Font License, self-hosted as WOFF2 in `assets/fonts/`.
 - **Icons & cover-art graphics**: hand-drawn inline SVG in `index.html` / `style.css`.
 - **Project imagery**: see the table above; IDM-VTON teaser belongs to the upstream IDM-VTON project.
+- **Project credits**: Chad model by Arjun Verma ([@vermarjun](https://github.com/vermarjun)), browser API integration by Harsh Kumar; IDM-VTON pipeline by [yisol/IDM-VTON](https://github.com/yisol/IDM-VTON) (CC BY-NC-SA 4.0); Churn Prediction based on [krishnaik06/ANN-Classification-Churn](https://github.com/krishnaik06/ANN-Classification-Churn) (GPL-3.0); Present-Me team project, app credit Pravesh ([@pravesh1731](https://github.com/pravesh1731)), related admin frontend at [pravesh1731/present_me_admin_frontend](https://github.com/pravesh1731/present_me_admin_frontend); AgriDirect based on [pravesh1731/agriDirect](https://github.com/pravesh1731/agriDirect) and the AgriDirect team repo [kritika1265/AgriDirect](https://github.com/kritika1265/AgriDirect) (MIT © 2025 AgriDirect Development Team).
 - **Status**: personal portfolio, built in 2026.
